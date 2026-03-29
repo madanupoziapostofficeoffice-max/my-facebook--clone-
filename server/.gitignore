@@ -1,0 +1,41 @@
+# Dependency directories (এগুলো অনেক বড়, তাই ইগনোর করা হয়)
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables (পাসওয়ার্ড ও সিক্রেট ফাইল - খুবই গুরুত্বপূর্ণ)
+.env
+server/.env
+client/.env
+
+# Production build files (কম্পিউটার দ্বারা তৈরি ফাইল)
+build/
+client/build/
+dist/
+server/dist/
+
+# Logs (এরর লগ ফাইল)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files (আপনার VS Code এর সেটিংস)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files (অপারেটিং সিস্টেমের ফাইল)
+.DS_Store
+.DS_Store?
+_notes
+dstore
+thumbs.db
+desktop.ini
+
+# Uploaded content (ইউজারদের আপলোড করা ছবি - গিটহাবে না পাঠানোই ভালো)
+server/uploads/*
+!server/uploads/.gitkeep
